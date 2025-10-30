@@ -21,3 +21,15 @@ It uses Riot's **Data Dragon API** to fetch live champion data, and displays the
 - The following Python packages:
   ```bash
   pip install requests Pillow pygame
+
+  ## 💻 How to RUN
+- Clone the repo
+git clone https://github.com/ickotron/league_role_recommender.git
+cd league_role_recommender
+
+- Install dependencies
+pip install -r requirements.txt
+
+- Run the app
+python main.py
+
