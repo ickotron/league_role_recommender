@@ -1,0 +1,26 @@
+# --- Python build files ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# --- Virtual environments ---
+venv/
+env/
+ENV/
+.venv/
+
+# --- OS / IDE files ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Local cache ---
+champions.json
+
+# --- Audio / media (optional) ---
+*.mp3
+*.wav
+*.ogg
